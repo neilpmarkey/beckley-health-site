@@ -201,3 +201,12 @@ nav a[aria-current="page"]{color:var(--ink)}
 @media (min-width:821px){.eco.four .co.us:last-child:nth-child(odd){grid-column:1 / -1}}
 @media (min-width:1081px){.people.four.five{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media (min-width:821px) and (max-width:1080px){.people.four.five{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* flourishing section */
+#flourishing .flourish-lede{max-width:62ch;margin-top:clamp(4px,1vw,8px)}
+.flourish{list-style:none;margin:clamp(28px,4vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}
+.flourish li{font-family:var(--display);font-weight:300;color:var(--ink);font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.2;padding:18px clamp(12px,1.6vw,20px) 4px 0}
+.flourish li span{display:block;font-family:var(--sans);font-weight:500;font-size:0.7rem;letter-spacing:0.12em;color:var(--body);margin-bottom:10px}
+.flourish-note{margin-top:clamp(24px,3vw,36px);font-size:0.92rem;max-width:70ch;color:var(--body)}
+.flourish-note .more{margin-left:6px}
+@media (max-width:820px){.flourish{grid-template-columns:minmax(0,1fr)}.flourish li{display:flex;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}.flourish li span{margin:0;min-width:2ch}}
