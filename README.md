@@ -1,8 +1,7 @@
-# Beckley Health site
+# Beckley Health
+Public website at [beckleyhealth.com](https://beckleyhealth.com/). Deploy these static files from the repository root. There is no build step.
 
-Public company site for [Beckley Health](https://beckleyhealth.com/).
-
-- `index.html`, `research.html`, `mission.html` and `speaking.html` are the pages. `ecosystem.html` only redirects to the mission page. Styles are in `assets/site.css`. The homepage includes organization metadata in JSON-LD. No executable scripts, tracking or cookies.
-- `assets/` holds the hero photo in two sizes, the share image and the browser tab icon.
-- The four public pages are listed in `sitemap.xml`. Keep their canonical URLs and the sitemap in sync. `robots.txt` allows crawling. The former ecosystem URL is a redirect and remains excluded from indexing.
-- The serif is Spectral from Google Fonts, the brand style guide's web fallback. The brand typeface is not included because its web licence has not been confirmed for this domain.
+- The five public pages are index.html, impact.html, mission.html, research.html and speaking.html. The legacy ecosystem.html address redirects to the foundation section of mission.html. Keep the sitemap and canonical URLs in sync.
+- The pages use health.css and Spectral from Google Fonts. The earlier assets/site.css is retained for the previous layout. Images are Beckley photographs. The site has no executable scripts, analytics or tracking cookies.
+- The Impact page links to the public guest accounts, financial aid information and Memorial Fund. Retain source dates, links and research limitations when updating figures. Ensure permission before adding new personal accounts or photographs.
+- Preview the site by serving the folder at the root of a local web server.
