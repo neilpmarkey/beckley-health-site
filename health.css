@@ -62,7 +62,7 @@ header{position:relative;z-index:3}
 .home .outline:hover{color:var(--ink);background:white}
 .hero{position:relative;isolation:isolate;background:#34382b;color:white}
 .hero:before,.landscape{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero:before{content:"";z-index:-1;background:linear-gradient(180deg,rgba(11,16,10,.48),rgba(11,16,10,.04) 32%,rgba(8,12,8,.14) 58%,rgba(8,11,6,.57)),linear-gradient(95deg,rgba(12,16,9,.54),rgba(11,14,8,.28) 54%,rgba(11,14,8,.05) 90%)}
+.hero:before{content:"";z-index:-1;background:linear-gradient(180deg,rgba(11,16,10,.56),rgba(11,16,10,.04) 32%,rgba(8,12,8,.14) 58%,rgba(8,11,6,.57)),linear-gradient(95deg,rgba(12,16,9,.62),rgba(11,14,8,.33) 54%,rgba(11,14,8,.05) 90%)}
 .hero-inner{position:relative;display:flex;align-items:flex-end;min-height:clamp(675px,84svh,965px);padding-block:clamp(182px,17vw,300px) clamp(68px,6.1vw,110px)}
 .hero h1{font-size:clamp(60px,5.95vw,100px);letter-spacing:-.055em;line-height:1.02;text-wrap:initial;text-shadow:0 2px 16px #0002}
 .hero p{max-width:555px;font-size:clamp(18px,1.4vw,22px);line-height:1.52;letter-spacing:-.014em;margin-top:24px;text-shadow:0 1px 9px #0004}
@@ -119,8 +119,12 @@ h2+.people{margin-top:48px}
 #press{border:0;padding-top:0}
 .publications{display:grid;grid-template-columns:repeat(3,1fr);gap:0 4vw}
 .presslink{font-size:clamp(25px,2.15vw,34px);padding:26px 0;border-top:1px solid var(--line);justify-content:space-between}
-.listen{margin-top:30px;color:var(--dim)}
-.listen a{color:var(--ink)}
+.interview{display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:var(--gap);margin-top:50px;padding-top:66px;border-top:1px solid var(--line)}
+.interview picture{aspect-ratio:1.7}
+.interview h3+p{margin-top:20px}
+.reach{max-width:465px}
+#heather{padding-top:clamp(46px,4.1vw,70px)}
+#heather .copy{align-self:start;padding-top:clamp(0px,1.5vw,23px)}
 .choices{display:flex;flex-direction:column}
 .choice{padding:18px 0;font-size:clamp(18px,1.38vw,23px);gap:28px;border-top:1px solid var(--line);justify-content:space-between}
 .choice:last-child{border-bottom:1px solid var(--line)}
@@ -131,7 +135,7 @@ h2+.people{margin-top:48px}
 .foot a{text-decoration:none}
 .fine{border-top:1px solid var(--line);padding-block:30px;color:var(--dim);font-size:14px}
 .fine a{font-size:14px;color:white}
-.intro{padding-block:clamp(70px,7vw,115px)}
+.intro{padding-block:clamp(52px,4.7vw,80px)}
 .intro h1{max-width:1110px}
 .jump{display:flex;align-items:center;gap:14px 3vw;flex-wrap:wrap;margin-top:40px}
 .jump a{border-bottom:1px solid var(--line);padding-bottom:5px}
@@ -196,7 +200,7 @@ h2+.people{margin-top:48px}
  .hero-inner{min-height:clamp(660px,88svh,820px);padding-block:159px 75px}
  .hero h1{font-size:clamp(45px,9.8vw,65px);line-height:1.03;max-width:550px;text-wrap:balance}
  .hero p{font-size:17px;line-height:1.5;max-width:475px;margin-top:20px}
- .hero:before{background:linear-gradient(180deg,rgba(6,9,4,.52),rgba(6,9,4,.12) 24%,rgba(6,9,4,.5) 54%,rgba(6,9,4,.74))}
+ .hero:before{background:linear-gradient(180deg,rgba(6,9,4,.62),rgba(6,9,4,.18) 24%,rgba(6,9,4,.5) 54%,rgba(6,9,4,.74))}
  .landscape{object-position:36% center}
  .hero .actions{gap:19px 24px;margin-top:26px}
  .hero .line,.hero .button{font-size:15px}
@@ -232,7 +236,9 @@ h2+.people{margin-top:48px}
  .person .line{font-size:14px;gap:2px}
  .fold{margin-top:44px}
  .publications{grid-template-columns:1fr}.presslink{padding-block:17px}
- .listen a{margin-top:8px}
+ .interview{grid-template-columns:100%;gap:22px;margin-top:23px;padding-top:36px}
+ #heather{padding-top:30px}
+ #heather .copy{padding-top:0}
  .two h2+p{margin-top:16px}
  .foot{grid-template-columns:1fr 1fr;gap:30px 18px;padding-block:48px}
  .foot .brand{grid-column:auto}
@@ -252,7 +258,7 @@ h2+.people{margin-top:48px}
 }
 @media(max-width:480px){
  .hero h1 br{display:none}
- .hero h1{font-size:10.95vw;text-wrap:initial}
+ .hero h1{font-size:11.25vw;text-wrap:balance}
  .hero .actions{align-items:flex-start;flex-direction:column}
  .hero-inner{min-height:clamp(665px,91svh,790px)}
  .people,.board{grid-template-columns:1fr;gap:40px}
