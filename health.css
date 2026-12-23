@@ -329,3 +329,43 @@ h2+.people{margin-top:48px}
  .geo-info{grid-template-columns:100%;gap:26px;padding-top:29px}
  .geo-info .actions{margin-top:12px}
 }
+
+/* Keep the entire scientific figure, including its comparison labels, in view. */
+.scan{background:#000;color:#fff}
+.scan-layout{padding-block:clamp(65px,6.1vw,106px);display:grid;align-items:center;
+ grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);grid-template-rows:auto auto;
+ grid-template-areas:"image title" "image text";gap:22px clamp(44px,5.35vw,89px)}
+.scan-title{grid-area:title;align-self:end}
+.scan-title h2{font-size:clamp(41px,4.35vw,72px);color:var(--sand)}
+.scan-title .eyebrow{color:#c9cbbf;margin:0 0 16px}
+.scan-explanation{grid-area:text;align-self:start}
+.scan-explanation .actions{margin-top:20px}
+.scan-explanation .note{font-size:15px;line-height:1.5}
+.scan-figure{grid-area:image;min-width:0}
+.scan-art{display:block;cursor:zoom-in}
+.scan-art img{display:block;width:100%;height:auto}
+.scan-figure figcaption{border-top:1px solid #ffffff40;display:flex;align-items:baseline;gap:12px 20px;justify-content:space-between;
+ margin-top:18px;padding-top:16px;font-size:13px;color:#c8c9c1;line-height:1.55}
+.scan-figure a{color:white}
+.scan-enlarge{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none;font-size:14px}
+.scan-enlarge .arrow{height:15px;width:15px}
+.scan-figure a:hover,.scan-figure a:focus-visible{color:var(--sand)}
+@media(max-width:1050px){
+ .scan-layout{grid-template-columns:1.08fr 1fr;column-gap:4.6vw}
+ .scan-figure figcaption{flex-wrap:wrap}
+}
+@media(max-width:880px){
+ .scan-layout{grid-template-columns:100%;grid-template-rows:auto auto auto;grid-template-areas:"title" "image" "text";row-gap:26px;max-width:675px}
+ .scan-explanation{max-width:100%}
+ .scan-figure figcaption{margin-top:12px;padding-top:12px;gap:9px 16px}
+ .scan-figure figcaption span{max-width:450px}
+}
+@media(max-width:540px){
+ .scan-layout{padding-block:50px;row-gap:22px}
+ .scan-title .eyebrow{font-size:10px;letter-spacing:.09em}
+ .scan-art{width:calc(100% + 2 * var(--pad));margin-inline:calc(-1 * var(--pad))}
+ .scan-figure figcaption{display:grid;grid-template-columns:1fr auto;align-items:start;font-size:12px;gap:14px}
+ .scan-enlarge{font-size:13px;gap:2px}
+ .scan-explanation .line{font-size:15px}
+ .scan-title h2{font-size:clamp(37px,9vw,44px)}
+}
